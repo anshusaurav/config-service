@@ -1,0 +1,2 @@
+workers: 12
+log_level: error
